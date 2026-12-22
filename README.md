@@ -193,7 +193,7 @@ print(table.groupby("theme").size().sort_values(ascending=False))
 
 If you use the bibliography, evidence tables, data, figures, or framework, please cite this resource:
 
-> Narimani, M., and Farajpoor, P. (2026). *Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data* (Version 1.0.1) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.25539534
+> Narimani, M., and Farajpoor, P. (2026). *Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data* (Version 1.0.2) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.25539534
 
 ```bibtex
 @misc{narimani2026reliable_resource,
@@ -201,7 +201,7 @@ If you use the bibliography, evidence tables, data, figures, or framework, pleas
   title     = {Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning:
                Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data},
   year      = {2026},
-  version   = {1.0.1},
+  version   = {1.0.2},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25539534},
   url       = {https://doi.org/10.5281/zenodo.25539534}
