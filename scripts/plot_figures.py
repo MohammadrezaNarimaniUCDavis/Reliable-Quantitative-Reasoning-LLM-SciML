@@ -44,9 +44,6 @@ def canvas(title,subtitle,height=5.7):
     fig=plt.figure(figsize=(10.8,height),facecolor="white")
     fig.text(.045,.948,title,fontsize=17,fontweight="bold",va="top")
     fig.text(.045,.884,subtitle,fontsize=9.2,color=MUTED,va="top")
-    fig.add_artist(Rectangle((.045,.971),.91,.004,transform=fig.transFigure,color="#cddde3"))
-    fig.add_artist(Rectangle((.045,.971),.16,.004,transform=fig.transFigure,color=TEAL))
-    fig.text(.955,.943,"",ha="right",va="top",fontsize=13,color=TEAL,weight="bold")
     return fig
 
 def save(fig,n,slug,source,detail):
