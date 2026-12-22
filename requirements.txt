@@ -1,0 +1,7 @@
+jsonschema>=4.18
+matplotlib>=3.8
+numpy>=1.26
+pandas>=2.1
+seaborn>=0.13
+requests>=2.31
+openpyxl>=3.1

@@ -1,0 +1,8 @@
+Source,Retrieval date,Observed count,Record,Interpretation
+Google Scholar,2026-12-02,1239,Author-linked aggregate,Two version clusters with overlap
+Google Scholar,2026-12-02,1207,Published cluster,Main cluster
+Google Scholar,2026-12-02,238,Aggregate graph 2025,Citing-publication-year bin as currently indexed
+Google Scholar,2026-12-02,963,Aggregate graph 2026,Citing-publication-year bin as currently indexed
+OpenAlex,2026-12-02,964,W4413427262,Indexed reference links under OpenAlex work definition
+Crossref,2026-12-02,342,10.1016/j.inffus.2025.103599,Linked Crossref reference deposits
+Semantic Scholar,2026-12-02,696,986e813f4c4f36786c3642cb9c8718586e47bdcf,Semantic Scholar record

@@ -1,0 +1,8 @@
+{
+  "label": "reference_crossref",
+  "time": "2026-12-02T14:20:44-08:00",
+  "http_status": 200,
+  "url": "https://api.crossref.org/works/10.1016/j.inffus.2025.103599",
+  "params": {},
+  "raw_file": "reference_crossref.json"
+}

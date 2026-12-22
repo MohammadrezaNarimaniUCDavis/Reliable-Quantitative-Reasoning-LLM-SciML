@@ -1,0 +1,23 @@
+﻿geography,comparison_group,baseline,anchor,matched_weeks,weeks_both_at_least_5,median_ratio,relative_median_abs_deviation,passes_diagnostic,rescaling_applied
+Worldwide,B,direction,AI for Science,212,67,2.125,0.016,True,False
+Worldwide,B,direction,Agentic AI,212,92,2.1319,0.0144,True,False
+Worldwide,C,direction,AI for Science,212,85,0.7,0.0101,True,False
+Worldwide,C,direction,Scientific Foundation Models,212,0,,,False,False
+Worldwide,C,direction,Scientific Machine Learning,212,9,0.6667,0.0625,False,False
+Worldwide,D,direction,AI for Science,212,85,0.7,0.0101,True,False
+Worldwide,D,direction,Scientific Machine Learning,212,9,0.6667,0.0625,False,False
+Worldwide,E,direction,Scientific Machine Learning,212,9,0.3529,0.0556,False,False
+Worldwide,S,direction,Large Quantitative Models,212,0,,,False,False
+Worldwide,S,direction,Scientific Foundation Models,212,0,,,False,False
+Worldwide,S,direction,Scientific Machine Learning,212,9,0.1333,0.0465,False,False
+United States,B,direction,AI for Science,212,69,2.2273,0.0122,True,False
+United States,B,direction,Agentic AI,212,98,2.247,0.0172,True,False
+United States,C,direction,AI for Science,212,97,0.6786,0.0132,True,False
+United States,C,direction,Scientific Foundation Models,212,0,,,False,False
+United States,C,direction,Scientific Machine Learning,212,6,0.7083,0.0588,False,False
+United States,D,direction,AI for Science,212,97,0.6786,0.0132,True,False
+United States,D,direction,Scientific Machine Learning,212,6,0.7083,0.0588,False,False
+United States,E,direction,Scientific Machine Learning,212,6,0.3167,0.0526,False,False
+United States,S,direction,Large Quantitative Models,212,0,,,False,False
+United States,S,direction,Scientific Foundation Models,212,0,,,False,False
+United States,S,direction,Scientific Machine Learning,212,6,0.118,0.0499,False,False

@@ -1,0 +1,13 @@
+{
+  "label": "reference_citing_pilot",
+  "time": "2026-12-02T14:20:44-08:00",
+  "http_status": 200,
+  "url": "https://api.openalex.org/works",
+  "params": {
+    "filter": "cites:W4413427262,to_publication_date:2026-12-02,type:article|review",
+    "sort": "cited_by_count:desc",
+    "per_page": 18,
+    "select": "id,doi,title,display_name,publication_date,publication_year,type,authorships,primary_location,open_access,best_oa_location,cited_by_count,primary_topic"
+  },
+  "raw_file": "reference_citing_pilot.json"
+}

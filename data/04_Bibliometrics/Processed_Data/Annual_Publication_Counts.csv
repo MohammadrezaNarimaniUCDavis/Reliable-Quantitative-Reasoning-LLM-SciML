@@ -1,0 +1,105 @@
+﻿query_key,phrase,year,indexed_records,period_status,source
+lqm,large quantitative models,2019,0,Calendar year,counts_lqm.json
+lqm,large quantitative models,2020,0,Calendar year,counts_lqm.json
+lqm,large quantitative models,2021,0,Calendar year,counts_lqm.json
+lqm,large quantitative models,2022,0,Calendar year,counts_lqm.json
+lqm,large quantitative models,2023,0,Calendar year,counts_lqm.json
+lqm,large quantitative models,2024,0,Calendar year,counts_lqm.json
+lqm,large quantitative models,2025,0,Calendar year,counts_lqm.json
+lqm,large quantitative models,2026,7,Through December 2; indexing incomplete,counts_lqm.json
+quantitative_ai,quantitative AI,2019,0,Calendar year,counts_quantitative_ai.json
+quantitative_ai,quantitative AI,2020,2,Calendar year,counts_quantitative_ai.json
+quantitative_ai,quantitative AI,2021,3,Calendar year,counts_quantitative_ai.json
+quantitative_ai,quantitative AI,2022,2,Calendar year,counts_quantitative_ai.json
+quantitative_ai,quantitative AI,2023,4,Calendar year,counts_quantitative_ai.json
+quantitative_ai,quantitative AI,2024,6,Calendar year,counts_quantitative_ai.json
+quantitative_ai,quantitative AI,2025,28,Calendar year,counts_quantitative_ai.json
+quantitative_ai,quantitative AI,2026,34,Through December 2; indexing incomplete,counts_quantitative_ai.json
+llm,large language models,2019,15,Calendar year,counts_llm.json
+llm,large language models,2020,22,Calendar year,counts_llm.json
+llm,large language models,2021,80,Calendar year,counts_llm.json
+llm,large language models,2022,309,Calendar year,counts_llm.json
+llm,large language models,2023,5132,Calendar year,counts_llm.json
+llm,large language models,2024,16869,Calendar year,counts_llm.json
+llm,large language models,2025,37802,Calendar year,counts_llm.json
+llm,large language models,2026,79863,Through December 2; indexing incomplete,counts_llm.json
+ai_for_science,AI for science,2019,0,Calendar year,counts_ai_for_science.json
+ai_for_science,AI for science,2020,0,Calendar year,counts_ai_for_science.json
+ai_for_science,AI for science,2021,4,Calendar year,counts_ai_for_science.json
+ai_for_science,AI for science,2022,5,Calendar year,counts_ai_for_science.json
+ai_for_science,AI for science,2023,14,Calendar year,counts_ai_for_science.json
+ai_for_science,AI for science,2024,35,Calendar year,counts_ai_for_science.json
+ai_for_science,AI for science,2025,86,Calendar year,counts_ai_for_science.json
+ai_for_science,AI for science,2026,223,Through December 2; indexing incomplete,counts_ai_for_science.json
+scientific_fm,scientific foundation models,2019,0,Calendar year,counts_scientific_fm.json
+scientific_fm,scientific foundation models,2020,0,Calendar year,counts_scientific_fm.json
+scientific_fm,scientific foundation models,2021,2,Calendar year,counts_scientific_fm.json
+scientific_fm,scientific foundation models,2022,0,Calendar year,counts_scientific_fm.json
+scientific_fm,scientific foundation models,2023,0,Calendar year,counts_scientific_fm.json
+scientific_fm,scientific foundation models,2024,3,Calendar year,counts_scientific_fm.json
+scientific_fm,scientific foundation models,2025,7,Calendar year,counts_scientific_fm.json
+scientific_fm,scientific foundation models,2026,58,Through December 2; indexing incomplete,counts_scientific_fm.json
+scientific_ml,scientific machine learning,2019,2,Calendar year,counts_scientific_ml.json
+scientific_ml,scientific machine learning,2020,16,Calendar year,counts_scientific_ml.json
+scientific_ml,scientific machine learning,2021,28,Calendar year,counts_scientific_ml.json
+scientific_ml,scientific machine learning,2022,47,Calendar year,counts_scientific_ml.json
+scientific_ml,scientific machine learning,2023,58,Calendar year,counts_scientific_ml.json
+scientific_ml,scientific machine learning,2024,108,Calendar year,counts_scientific_ml.json
+scientific_ml,scientific machine learning,2025,193,Calendar year,counts_scientific_ml.json
+scientific_ml,scientific machine learning,2026,518,Through December 2; indexing incomplete,counts_scientific_ml.json
+agentic_ai,agentic AI,2019,13,Calendar year,counts_agentic_ai.json
+agentic_ai,agentic AI,2020,10,Calendar year,counts_agentic_ai.json
+agentic_ai,agentic AI,2021,8,Calendar year,counts_agentic_ai.json
+agentic_ai,agentic AI,2022,18,Calendar year,counts_agentic_ai.json
+agentic_ai,agentic AI,2023,63,Calendar year,counts_agentic_ai.json
+agentic_ai,agentic AI,2024,160,Calendar year,counts_agentic_ai.json
+agentic_ai,agentic AI,2025,1465,Calendar year,counts_agentic_ai.json
+agentic_ai,agentic AI,2026,7681,Through December 2; indexing incomplete,counts_agentic_ai.json
+world_models,world models,2019,163,Calendar year,counts_world_models.json
+world_models,world models,2020,207,Calendar year,counts_world_models.json
+world_models,world models,2021,206,Calendar year,counts_world_models.json
+world_models,world models,2022,206,Calendar year,counts_world_models.json
+world_models,world models,2023,245,Calendar year,counts_world_models.json
+world_models,world models,2024,371,Calendar year,counts_world_models.json
+world_models,world models,2025,821,Calendar year,counts_world_models.json
+world_models,world models,2026,4598,Through December 2; indexing incomplete,counts_world_models.json
+physics_informed,physics-informed machine learning,2019,6,Calendar year,counts_physics_informed.json
+physics_informed,physics-informed machine learning,2020,23,Calendar year,counts_physics_informed.json
+physics_informed,physics-informed machine learning,2021,51,Calendar year,counts_physics_informed.json
+physics_informed,physics-informed machine learning,2022,104,Calendar year,counts_physics_informed.json
+physics_informed,physics-informed machine learning,2023,164,Calendar year,counts_physics_informed.json
+physics_informed,physics-informed machine learning,2024,242,Calendar year,counts_physics_informed.json
+physics_informed,physics-informed machine learning,2025,451,Calendar year,counts_physics_informed.json
+physics_informed,physics-informed machine learning,2026,998,Through December 2; indexing incomplete,counts_physics_informed.json
+math_reasoning,mathematical reasoning,2019,237,Calendar year,counts_math_reasoning.json
+math_reasoning,mathematical reasoning,2020,276,Calendar year,counts_math_reasoning.json
+math_reasoning,mathematical reasoning,2021,271,Calendar year,counts_math_reasoning.json
+math_reasoning,mathematical reasoning,2022,295,Calendar year,counts_math_reasoning.json
+math_reasoning,mathematical reasoning,2023,363,Calendar year,counts_math_reasoning.json
+math_reasoning,mathematical reasoning,2024,552,Calendar year,counts_math_reasoning.json
+math_reasoning,mathematical reasoning,2025,1092,Calendar year,counts_math_reasoning.json
+math_reasoning,mathematical reasoning,2026,2477,Through December 2; indexing incomplete,counts_math_reasoning.json
+physical_ai,physical AI,2019,0,Calendar year,counts_physical_ai.json
+physical_ai,physical AI,2020,0,Calendar year,counts_physical_ai.json
+physical_ai,physical AI,2021,2,Calendar year,counts_physical_ai.json
+physical_ai,physical AI,2022,1,Calendar year,counts_physical_ai.json
+physical_ai,physical AI,2023,2,Calendar year,counts_physical_ai.json
+physical_ai,physical AI,2024,10,Calendar year,counts_physical_ai.json
+physical_ai,physical AI,2025,60,Calendar year,counts_physical_ai.json
+physical_ai,physical AI,2026,750,Through December 2; indexing incomplete,counts_physical_ai.json
+time_series_fm,time series foundation models,2019,0,Calendar year,counts_time_series_fm.json
+time_series_fm,time series foundation models,2020,0,Calendar year,counts_time_series_fm.json
+time_series_fm,time series foundation models,2021,0,Calendar year,counts_time_series_fm.json
+time_series_fm,time series foundation models,2022,0,Calendar year,counts_time_series_fm.json
+time_series_fm,time series foundation models,2023,2,Calendar year,counts_time_series_fm.json
+time_series_fm,time series foundation models,2024,24,Calendar year,counts_time_series_fm.json
+time_series_fm,time series foundation models,2025,98,Calendar year,counts_time_series_fm.json
+time_series_fm,time series foundation models,2026,513,Through December 2; indexing incomplete,counts_time_series_fm.json
+digital_twins,digital twins,2019,533,Calendar year,counts_digital_twins.json
+digital_twins,digital twins,2020,1164,Calendar year,counts_digital_twins.json
+digital_twins,digital twins,2021,2016,Calendar year,counts_digital_twins.json
+digital_twins,digital twins,2022,3056,Calendar year,counts_digital_twins.json
+digital_twins,digital twins,2023,4444,Calendar year,counts_digital_twins.json
+digital_twins,digital twins,2024,6179,Calendar year,counts_digital_twins.json
+digital_twins,digital twins,2025,11675,Calendar year,counts_digital_twins.json
+digital_twins,digital twins,2026,21980,Through December 2; indexing incomplete,counts_digital_twins.json

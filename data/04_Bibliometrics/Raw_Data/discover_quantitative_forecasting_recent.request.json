@@ -1,0 +1,14 @@
+{
+  "label": "discover_quantitative_forecasting_recent",
+  "time": "2026-12-02T14:26:09-08:00",
+  "http_status": 200,
+  "url": "https://api.openalex.org/works",
+  "params": {
+    "search": "(\"foundation model\" OR \"foundation models\") AND (\"time series forecasting\" OR \"probabilistic forecasting\" OR \"weather forecasting\")",
+    "filter": "from_publication_date:2025-01-01,to_publication_date:2026-12-02,type:article|preprint|review",
+    "sort": "relevance_score:desc",
+    "per_page": 34,
+    "select": "id,doi,title,display_name,publication_date,publication_year,type,authorships,primary_location,open_access,best_oa_location,cited_by_count,primary_topic"
+  },
+  "raw_file": "discover_quantitative_forecasting_recent.json"
+}

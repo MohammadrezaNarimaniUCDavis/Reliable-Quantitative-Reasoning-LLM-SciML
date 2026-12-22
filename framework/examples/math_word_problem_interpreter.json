@@ -1,0 +1,35 @@
+{
+  "task_id": "math-dosage-interpreter-001",
+  "request": {
+    "text": "A patient weighing 68 kg needs 15 mg/kg/day of a drug divided into three doses. How many milligrams per dose?",
+    "requester_role": "clinical pharmacist",
+    "domain": "clinical dosing"
+  },
+  "specification": {
+    "operation": "arithmetic",
+    "target": {"quantity": "single dose", "unit": "mg"},
+    "inputs": [
+      {"name": "body_mass", "value": 68, "unit": "kg", "source": "user statement"},
+      {"name": "daily_rate", "value": 15, "unit": "mg/kg/d", "source": "user statement"},
+      {"name": "doses_per_day", "value": 3, "unit": "1/d", "source": "user statement"}
+    ],
+    "executable_form": "dose = body_mass * daily_rate / doses_per_day"
+  },
+  "engine": {
+    "class": "hybrid",
+    "name": "language model writes program; Python interpreter executes",
+    "version": "interpreter CPython 3.12",
+    "router": "planner routed arithmetic to interpreter"
+  },
+  "result": {"value": 340, "unit": "mg"},
+  "acceptance_checks": [
+    {"name": "dimensional analysis kg x mg/kg/d / (1/d) = mg", "kind": "unit_consistency", "independent": true, "outcome": "pass"},
+    {"name": "recomputation by independent calculator", "kind": "independent_solver", "independent": true, "observed": 340, "outcome": "pass"},
+    {"name": "within labeled maximum single dose", "kind": "constraint_check", "independent": true, "threshold": "500 mg", "observed": 340, "outcome": "pass"}
+  ],
+  "release": {
+    "decision": "release",
+    "rationale": "Specification matches the request, the computation is exact, and the result satisfies the safety constraint.",
+    "authority": "pharmacist review"
+  }
+}

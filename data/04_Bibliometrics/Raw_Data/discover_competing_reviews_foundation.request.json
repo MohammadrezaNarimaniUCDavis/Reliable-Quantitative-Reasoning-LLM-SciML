@@ -1,0 +1,14 @@
+{
+  "label": "discover_competing_reviews_foundation",
+  "time": "2026-12-02T14:26:11-08:00",
+  "http_status": 200,
+  "url": "https://api.openalex.org/works",
+  "params": {
+    "search": "(\"scientific foundation models\" OR \"language models in scientific discovery\" OR \"AI for science\") AND (\"survey\" OR \"review\")",
+    "filter": "from_publication_date:2000-01-01,to_publication_date:2024-12-31,type:article|preprint|review",
+    "sort": "cited_by_count:desc",
+    "per_page": 29,
+    "select": "id,doi,title,display_name,publication_date,publication_year,type,authorships,primary_location,open_access,best_oa_location,cited_by_count,primary_topic"
+  },
+  "raw_file": "discover_competing_reviews_foundation.json"
+}

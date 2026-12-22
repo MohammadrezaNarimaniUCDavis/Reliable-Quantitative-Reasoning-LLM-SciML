@@ -1,0 +1,10 @@
+{
+  "label": "reference_semantic_scholar",
+  "time": "2026-12-02T14:20:44-08:00",
+  "http_status": 200,
+  "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.inffus.2025.103599",
+  "params": {
+    "fields": "title,citationCount,year,publicationDate,externalIds"
+  },
+  "raw_file": "reference_semantic_scholar.json"
+}

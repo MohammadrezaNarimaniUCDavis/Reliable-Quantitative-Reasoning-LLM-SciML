@@ -1,0 +1,12 @@
+{
+  "label": "counts_math_reasoning",
+  "time": "2026-12-02T14:20:46-08:00",
+  "http_status": 200,
+  "url": "https://api.openalex.org/works",
+  "params": {
+    "filter": "title_and_abstract.search:\"mathematical reasoning\",from_publication_date:2019-01-01,to_publication_date:2026-12-02,type:article|preprint|review",
+    "group_by": "publication_year",
+    "per_page": 200
+  },
+  "raw_file": "counts_math_reasoning.json"
+}

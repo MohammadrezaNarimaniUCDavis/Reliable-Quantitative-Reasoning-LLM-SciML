@@ -1,0 +1,45 @@
+{
+  "task_id": "pde-heat-surrogate-001",
+  "request": {
+    "text": "Estimate the peak temperature in the plate after 30 seconds if the left edge is held at 400 K.",
+    "requester_role": "thermal design engineer",
+    "domain": "heat transfer"
+  },
+  "specification": {
+    "operation": "simulation",
+    "target": {"quantity": "maximum temperature over the domain at t = 30 s", "unit": "K", "dimension": "Θ"},
+    "inputs": [
+      {"name": "thermal_diffusivity", "value": 9.7e-5, "unit": "m2/s", "source": "material datasheet"},
+      {"name": "initial_temperature", "value": 300, "unit": "K", "source": "user statement"}
+    ],
+    "conditions": {
+      "horizon": "0-30 s",
+      "domain_geometry": "0.1 m x 0.1 m square plate",
+      "initial_conditions": "uniform 300 K",
+      "boundary_conditions": "Dirichlet 400 K on left edge; insulated (Neumann zero flux) elsewhere",
+      "resolution": "128 x 128 grid"
+    },
+    "accuracy_requirement": {"metric": "relative L2 error against reference solver", "threshold": 0.01},
+    "executable_form": "operator(u0, bc, kappa, t=30.0)"
+  },
+  "engine": {
+    "class": "neural_operator",
+    "name": "Fourier neural operator surrogate",
+    "version": "trained 2026-10, heat-2D dataset",
+    "configuration": {"modes": 16, "width": 64}
+  },
+  "result": {"value": 400.0, "unit": "K", "uncertainty": {"representation": "none"}},
+  "acceptance_checks": [
+    {"name": "PDE residual on evaluation grid", "kind": "residual", "independent": true, "threshold": 0.001, "observed": 0.004, "outcome": "fail"},
+    {"name": "comparison with finite-difference reference", "kind": "independent_solver", "independent": true, "threshold": 0.01, "observed": 0.027, "outcome": "fail"},
+    {"name": "insulated edges carry zero flux", "kind": "boundary_condition", "independent": true, "outcome": "fail"}
+  ],
+  "baselines": [
+    {"name": "explicit finite-difference solver", "class": "numerical_solver", "score": 0.0, "metric": "relative L2 error (reference)"}
+  ],
+  "release": {
+    "decision": "revise",
+    "rationale": "The surrogate was trained only on all-Dirichlet boundaries; the mixed boundary condition lies outside its training distribution. The reference solver result is reported instead and the surrogate output is withheld.",
+    "authority": "verification rule: residual and reference checks must pass"
+  }
+}

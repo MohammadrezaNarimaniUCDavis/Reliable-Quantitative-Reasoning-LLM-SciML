@@ -1,0 +1,14 @@
+{
+  "label": "discover_lqm_specificity_foundation",
+  "time": "2026-12-02T14:26:12-08:00",
+  "http_status": 200,
+  "url": "https://api.openalex.org/works",
+  "params": {
+    "search": "\"large quantitative models\" OR \"quantitative AI\"",
+    "filter": "from_publication_date:2000-01-01,to_publication_date:2024-12-31,type:article|preprint|review",
+    "sort": "cited_by_count:desc",
+    "per_page": 29,
+    "select": "id,doi,title,display_name,publication_date,publication_year,type,authorships,primary_location,open_access,best_oa_location,cited_by_count,primary_topic"
+  },
+  "raw_file": "discover_lqm_specificity_foundation.json"
+}

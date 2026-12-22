@@ -1,0 +1,12 @@
+{
+  "label": "lqm_pilot",
+  "time": "2026-12-02T14:20:44-08:00",
+  "http_status": 200,
+  "url": "https://api.openalex.org/works",
+  "params": {
+    "filter": "title_and_abstract.search:\"large quantitative models\",to_publication_date:2026-12-02",
+    "per_page": 25,
+    "select": "id,doi,title,display_name,publication_date,publication_year,type,authorships,primary_location,open_access,best_oa_location,cited_by_count,primary_topic"
+  },
+  "raw_file": "lqm_pilot.json"
+}

@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/MohammadrezaNarimaniUCDavis/Reliable-Quantitative-Reasoning-LLM-SciML/framework/task_specification.schema.json",
+  "title": "Typed quantitative task record",
+  "description": "A record that links a natural-language scientific request to an executable quantitative specification, the engine that computed the result, the independent checks applied to that result, and the decision to release, revise, or abstain. Each record supports a matched comparison between language-only, conventional-engine, learned-engine, and hybrid workflows.",
+  "type": "object",
+  "required": ["task_id", "request", "specification", "engine", "acceptance_checks", "release"],
+  "additionalProperties": false,
+  "properties": {
+    "task_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._-]+$",
+      "description": "Stable identifier of the task record."
+    },
+    "request": {
+      "type": "object",
+      "description": "The original question exactly as posed, before formalization.",
+      "required": ["text"],
+      "additionalProperties": false,
+      "properties": {
+        "text": {"type": "string", "minLength": 1},
+        "requester_role": {"type": "string", "description": "For example: analyst, domain scientist, operator."},
+        "domain": {"type": "string", "description": "Scientific or engineering domain of the request."}
+      }
+    },
+    "specification": {
+      "type": "object",
+      "description": "The executable formalization of the request. Specification errors arise here, before any engine runs.",
+      "required": ["operation", "target", "inputs"],
+      "additionalProperties": false,
+      "properties": {
+        "operation": {
+          "type": "string",
+          "enum": ["arithmetic", "symbolic", "statistical_estimation", "forecast", "simulation", "inverse_problem", "optimization", "control", "retrieval", "discovery"],
+          "description": "Type of quantitative operation."
+        },
+        "target": {
+          "type": "object",
+          "required": ["quantity"],
+          "additionalProperties": false,
+          "properties": {
+            "quantity": {"type": "string", "description": "Name of the quantity to be produced."},
+            "unit": {"type": "string", "description": "Unit of measurement, preferably in UCUM or SI notation."},
+            "dimension": {"type": "string", "description": "Physical dimension, for example L T^-1."},
+            "population": {"type": "string", "description": "Reference population, region, or system the quantity describes."}
+          }
+        },
+        "inputs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["name", "source"],
+            "additionalProperties": false,
+            "properties": {
+              "name": {"type": "string"},
+              "value": {},
+              "unit": {"type": "string"},
+              "source": {"type": "string", "description": "Dataset, measurement, retrieved document, or user statement."},
+              "provenance": {"type": "string", "description": "Persistent identifier, version, or retrieval timestamp."}
+            }
+          }
+        },
+        "conditions": {
+          "type": "object",
+          "description": "Conditions that make the operation well posed.",
+          "additionalProperties": false,
+          "properties": {
+            "horizon": {"type": "string", "description": "Forecast horizon or simulated time span."},
+            "conditioning_information": {"type": "array", "items": {"type": "string"}},
+            "domain_geometry": {"type": "string"},
+            "initial_conditions": {"type": "string"},
+            "boundary_conditions": {"type": "string"},
+            "resolution": {"type": "string"},
+            "data_cutoff": {"type": "string", "format": "date", "description": "Latest date of information available to the engine."},
+            "assumptions": {"type": "array", "items": {"type": "string"}}
+          }
+        },
+        "accuracy_requirement": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "metric": {"type": "string", "description": "For example: absolute error, relative L2 error, CRPS, coverage."},
+            "threshold": {"type": "number"},
+            "rationale": {"type": "string"}
+          }
+        },
+        "executable_form": {
+          "type": "string",
+          "description": "Program, equation, model call, or query that implements the specification."
+        }
+      }
+    },
+    "engine": {
+      "type": "object",
+      "description": "The component that performed the computation. Execution errors arise here.",
+      "required": ["class", "name"],
+      "additionalProperties": false,
+      "properties": {
+        "class": {
+          "type": "string",
+          "enum": ["language_model", "interpreter", "symbolic_solver", "numerical_solver", "statistical_forecaster", "learned_forecaster", "neural_operator", "physics_informed_network", "world_model", "robot_policy", "laboratory_instrument", "hybrid"]
+        },
+        "name": {"type": "string"},
+        "version": {"type": "string"},
+        "configuration": {"type": "object", "description": "Settings needed to reproduce the run, such as decoding parameters, solver tolerances, or random seeds."},
+        "router": {"type": "string", "description": "Component that selected this engine, if any."},
+        "compute_budget": {"type": "string", "description": "Tokens, wall time, or hardware used."}
+      }
+    },
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "value": {},
+        "unit": {"type": "string"},
+        "uncertainty": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "representation": {"type": "string", "enum": ["none", "interval", "quantiles", "distribution", "ensemble", "conformal_set"]},
+            "nominal_coverage": {"type": "number", "minimum": 0, "maximum": 1},
+            "values": {}
+          }
+        }
+      }
+    },
+    "acceptance_checks": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Checks applied to the result. Verification errors arise when these checks are missing, weak, or not independent of the engine.",
+      "items": {
+        "type": "object",
+        "required": ["name", "kind", "independent", "outcome"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string"},
+          "kind": {
+            "type": "string",
+            "enum": ["unit_consistency", "executable_test", "reference_solution", "independent_solver", "residual", "conservation", "boundary_condition", "calibration", "coverage", "proper_score", "backtest", "rollout_consistency", "closed_loop_outcome", "constraint_check", "formal_proof", "expert_review", "repeat_measurement"]
+          },
+          "independent": {"type": "boolean", "description": "True when the check does not reuse the engine or the data that produced the result."},
+          "threshold": {"type": ["number", "string"]},
+          "observed": {"type": ["number", "string", "boolean"]},
+          "outcome": {"type": "string", "enum": ["pass", "fail", "inconclusive", "not_run"]}
+        }
+      }
+    },
+    "baselines": {
+      "type": "array",
+      "description": "Matched comparators evaluated on the same inputs and budget.",
+      "items": {
+        "type": "object",
+        "required": ["name", "class"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string"},
+          "class": {"type": "string"},
+          "score": {"type": ["number", "string"]},
+          "metric": {"type": "string"}
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "run_timestamp": {"type": "string", "format": "date-time"},
+        "code_reference": {"type": "string", "description": "Repository URL and commit hash."},
+        "environment": {"type": "string"},
+        "data_hashes": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "release": {
+      "type": "object",
+      "description": "Decision on whether the computed output becomes a reported scientific result.",
+      "required": ["decision", "rationale"],
+      "additionalProperties": false,
+      "properties": {
+        "decision": {"type": "string", "enum": ["release", "revise", "abstain"]},
+        "rationale": {"type": "string"},
+        "authority": {"type": "string", "description": "Person or rule that authorized the decision."}
+      }
+    }
+  }
+}
