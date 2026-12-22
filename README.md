@@ -4,7 +4,7 @@
 
 ### A verified literature map, evidence base, and verification framework for hybrid AI workflows in science
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25539535.svg)](https://doi.org/10.5281/zenodo.25539535)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25539534.svg)](https://doi.org/10.5281/zenodo.25539534)
 [![Data license: CC BY 4.0](https://img.shields.io/badge/data%20license-CC%20BY%204.0-1f6feb.svg)](LICENSE-DATA.md)
 [![Code license: MIT](https://img.shields.io/badge/code%20license-MIT-2ea44f.svg)](LICENSE)
 ![Works reviewed](https://img.shields.io/badge/works%20reviewed-256-orange.svg)
@@ -57,7 +57,7 @@ This repository is the open companion resource of the review *Reliable Quantitat
 | Preprints replaced by confirmed published editions | **123** |
 | Preprints retained after arXiv, Crossref, and Scholar checks | **102** |
 | Evidence records | **256** claim-level entries and **256** structured extractions |
-| Google Trends raw exports | **36** files, worldwide and United States, retrieved December 2, 2026 |
+| Google Trends raw exports | **36** files (31 weekly timelines, 1 regional comparison, 4 related-query tables), worldwide and United States, retrieved December 2, 2026 |
 | OpenAlex phrase queries | **13** annual-count series plus discovery queries, with request records |
 | Figures | **8** (3 data figures reproducible from this repository, 5 conceptual schematics) |
 
@@ -149,7 +149,7 @@ Everything is also provided as a single Excel workbook, [`Evidence_Workbook.xlsx
 
 The [data folder](data) contains the dated evidence used to choose terminology and scope:
 
-- **Google Trends** (retrieved December 2, 2026): weekly interest from November 2022 to December 2026 for language-model, scientific-AI, quantitative-model, Physical AI, world-model, robotics, agent, evaluation, and inference terms, worldwide and in the United States. Censored `<1` values are preserved and summarized at a midpoint of 0.5. Manifests record the SHA-256 hash and source URL of every export.
+- **Google Trends** (retrieved December 2, 2026): weekly interest from November 2022 to December 2026 for language-model, scientific-AI, quantitative-model, Physical AI, world-model, robotics, agent, evaluation, and inference terms, worldwide and in the United States, together with a regional comparison and related-query tables. Censored `<1` values are preserved and summarized at a midpoint of 0.5. Manifests record the SHA-256 hash and source URL of every export.
 - **OpenAlex** (retrieved December 2, 2026): annual counts of title-and-abstract phrase matches, 2019–2026, with the exact filters and parameters of every request.
 
 The analysis scripts regenerate the processed tables byte-for-byte from the raw exports.
@@ -193,7 +193,7 @@ print(table.groupby("theme").size().sort_values(ascending=False))
 
 If you use the bibliography, evidence tables, data, figures, or framework, please cite this resource:
 
-> Narimani, M., and Farajpoor, P. (2026). *Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data* (Version 1.0.0) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.25539535
+> Narimani, M., and Farajpoor, P. (2026). *Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data* (Version 1.0.1) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.25539534
 
 ```bibtex
 @misc{narimani2026reliable_resource,
@@ -201,10 +201,10 @@ If you use the bibliography, evidence tables, data, figures, or framework, pleas
   title     = {Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning:
                Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data},
   year      = {2026},
-  version   = {1.0.0},
+  version   = {1.0.1},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25539535},
-  url       = {https://doi.org/10.5281/zenodo.25539535}
+  doi       = {10.5281/zenodo.25539534},
+  url       = {https://doi.org/10.5281/zenodo.25539534}
 }
 ```
 
@@ -213,7 +213,7 @@ GitHub also offers a ready-made citation through **Cite this repository**, gener
 ## License
 
 - **Data, documentation, and figures** are released under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE-DATA.md).
-- **Code** (`scripts/`, `framework/`, and `Analysis_Code/` folders) is released under the [MIT License](LICENSE).
+- **Code** (the Python files in `scripts/`, `framework/`, and the `Analysis_Code/` folders) is released under the [MIT License](LICENSE).
 
 Third-party sources: Google Trends data are provided by Google LLC and should be attributed to Google Trends. OpenAlex data are released by OurResearch under CC0. Bibliographic metadata were verified against Crossref and arXiv records. The cited works remain the property of their respective authors and publishers; no full texts are redistributed here.
 

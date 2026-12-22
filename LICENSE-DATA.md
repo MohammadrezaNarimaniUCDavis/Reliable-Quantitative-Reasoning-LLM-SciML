@@ -2,7 +2,7 @@
 
 Copyright © 2026 Mohammadreza Narimani and Parastoo Farajpoor
 
-The data, documentation, and figures in this repository (all content outside the `scripts/`, `framework/*.py`, and `Analysis_Code/` code files) are licensed under the Creative Commons Attribution 4.0 International License.
+The data, documentation, and figures in this repository (all content other than the Python files in `scripts/`, `framework/`, and the `Analysis_Code/` folders) are licensed under the Creative Commons Attribution 4.0 International License.
 
 **You are free to:**
 
@@ -18,7 +18,7 @@ Full legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>
 
 ## Recommended attribution
 
-> Narimani, M., and Farajpoor, P. (2026). Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data. Zenodo. https://doi.org/10.5281/zenodo.25539535. Licensed under CC BY 4.0.
+> Narimani, M., and Farajpoor, P. (2026). Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data. Zenodo. https://doi.org/10.5281/zenodo.25539534. Licensed under CC BY 4.0.
 
 ## Third-party content
 

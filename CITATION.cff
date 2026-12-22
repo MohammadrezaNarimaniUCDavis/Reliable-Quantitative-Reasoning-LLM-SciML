@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "If you use this resource, please cite it as below."
 title: "Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data"
 type: dataset
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-22
-doi: 10.5281/zenodo.25539535
-url: "https://doi.org/10.5281/zenodo.25539535"
+doi: 10.5281/zenodo.25539534
+url: "https://doi.org/10.5281/zenodo.25539534"
 repository-code: "https://github.com/MohammadrezaNarimaniUCDavis/Reliable-Quantitative-Reasoning-LLM-SciML"
 license: CC-BY-4.0
 authors:

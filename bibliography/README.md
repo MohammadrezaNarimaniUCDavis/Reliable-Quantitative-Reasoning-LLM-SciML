@@ -26,4 +26,4 @@ The complete reference library of the review: 256 works on language models, scie
 
 Every work located as a preprint was checked against arXiv journal references, Crossref, and Google Scholar. When a published edition was confirmed by title and author comparison, the published edition is cited; otherwise the preprint is cited and labeled as such. The full audit trail is in [`../evidence`](../evidence).
 
-Author names, venues, volumes, issues, and pages were normalized against Crossref records. Organization authors (for example, *OpenAI*, *DeepSeek-AI*, *Gemini Team*) are preserved as published.
+Author names, venues, volumes, issues, and pages were normalized against Crossref records where a registered DOI exists, and against arXiv, OpenReview, or proceedings pages otherwise. Organization authors (for example, *OpenAI*, *DeepSeek-AI*, *Gemini Team*) are preserved as published.
