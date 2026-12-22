@@ -163,7 +163,7 @@ The analysis scripts regenerate the processed tables byte-for-byte from the raw 
 | <img src="figures/Figure_5.png" width="100%"><br>**Figure 5.** Shared components, different verification | <img src="figures/Figure_6.png" width="100%"><br>**Figure 6.** Routing a quantitative task |
 | <img src="figures/Figure_7.png" width="100%"><br>**Figure 7.** Experimental design and the coverage–risk trade-off | <img src="figures/Figure_8.png" width="100%"><br>**Figure 8.** Closed-loop robotic control with constraint checks |
 
-Figures 4–8 are conceptual schematics illustrated with generative AI assistance and reviewed by the authors; their curves and example values are illustrative. See [`figures/README.md`](figures/README.md).
+See [`figures/README.md`](figures/README.md) for figure descriptions and regeneration.
 
 ## Quick start
 

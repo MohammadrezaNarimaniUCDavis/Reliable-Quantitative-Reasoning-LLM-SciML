@@ -19,6 +19,4 @@ Figures 1–3 are regenerated from the archived data with:
 python scripts/plot_figures.py      # writes to figures/generated/
 ```
 
-Figures 4–8 are conceptual schematics illustrated with generative AI assistance and reviewed by the authors. Curves and example values in these schematics are illustrative and do not report experimental results.
-
 All figures are released under CC BY 4.0. Please cite the resource when reusing them (see the main README).
